@@ -1,2 +1,10 @@
 # DataScience
 #this repository used for learning programming
+# linux command line
+cd Name_Folder
+ls
+cd ..
+# GitHub command line
+git add .
+git commit -m "Message"
+git push
