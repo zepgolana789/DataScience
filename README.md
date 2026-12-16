@@ -9,3 +9,4 @@ git add .
 git commit -m "<Message>"
 git push
 git clone <git_url>
+git pull
