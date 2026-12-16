@@ -4,6 +4,7 @@
 cd <Name_Folder>
 ls
 cd ..
+touch <Name file>
 # GitHub command line
 git add .
 git commit -m "<Message>"
